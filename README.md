@@ -53,4 +53,4 @@ Deployed using Netlify.
 
 ---
 
-Made with ❤️ as a special birthday surprise for Adnan Sir.
+Made with ❤️ as a special birthday surprise.
