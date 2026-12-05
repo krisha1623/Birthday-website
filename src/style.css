@@ -1,0 +1,654 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Pacifico&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Baloo 2', sans-serif;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.birthday-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f3e5ff, #ffe8ef, #fff1df);
+  overflow-x: hidden;
+}
+
+/* WELCOME */
+
+.welcome-screen {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+
+.welcome-card {
+  max-width: 700px;
+  width: 100%;
+  padding: 45px 25px;
+  text-align: center;
+  background: #ffffffc9;
+  border: 2px solid white;
+  border-radius: 35px;
+  box-shadow: 0 20px 60px #9d659a25;
+  animation: appear 1s ease;
+}
+
+.welcome-decoration {
+  font-size: 45px;
+}
+
+.welcome-label {
+  color: #a15c91;
+  letter-spacing: 4px;
+  font-weight: 800;
+}
+
+.welcome-card h1 {
+  color: #7545a0;
+  font-size: clamp(42px, 7vw, 72px);
+  line-height: 1.1;
+}
+
+.welcome-card h1 span {
+  color: #e77da9;
+  font-family: 'Pacifico', cursive;
+  font-weight: 400;
+}
+
+.welcome-subtitle {
+  color: #87617f;
+  font-size: 18px;
+}
+
+/* BUTTON */
+
+.surprise-button {
+  margin-top: 18px;
+  padding: 13px 34px;
+  border: none;
+  border-radius: 40px;
+  color: white;
+  background: linear-gradient(120deg, #bd75bd, #ef91ad);
+  font-size: 18px;
+  font-weight: 800;
+  box-shadow: 0 7px 20px #c47eac55;
+  transition: .25s;
+}
+
+.surprise-button:hover {
+  transform: translateY(-4px) scale(1.04);
+  box-shadow: 0 12px 25px #c47eac66;
+}
+
+/* MAIN MOVIE */
+
+.movie-page {
+  min-height: 100vh;
+  width: 100%;
+  padding: 15px 18px 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.movie-header {
+  margin: 0 auto 12px;
+}
+
+.bakery-label {
+  display: inline-block;
+  padding: 6px 20px;
+  border-radius: 30px;
+  background: #ffffffb8;
+  color: #a65f91;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.movie-header h1 {
+  color: #7545a0;
+  font-size: clamp(27px, 4vw, 43px);
+  margin: 5px 0;
+}
+
+/* LARGE ANIMATION */
+
+.movie-frame {
+  width: min(100%, 1050px);
+  height: min(65vh, 620px);
+  min-height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 8px;
+  background: #ffffffb8;
+  border: 3px solid white;
+  border-radius: 25px;
+  box-shadow: 0 15px 45px #966d9830;
+}
+
+.baking-gif {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 17px;
+  animation: gifAppear .8s ease;
+}
+
+/* COUNTDOWN */
+
+.countdown-display {
+  color: #d86b9f;
+  font-size: clamp(130px, 25vw, 240px);
+  font-weight: 800;
+  line-height: 1;
+  text-shadow: 0 8px 0 #f7c5dc;
+  animation: countdownPop .8s ease infinite alternate;
+}
+
+/* BUTTON AREA */
+
+.action-area {
+  padding: 8px 15px;
+  animation: appear .7s ease;
+}
+
+.action-area p {
+  color: #92547b;
+  font-size: 17px;
+  margin: 5px 0;
+  font-weight: 600;
+}
+
+.action-area h2 {
+  color: #a64e88;
+  font-size: clamp(25px, 4vw, 38px);
+  margin: 8px 0;
+}
+
+/* ANIMATIONS */
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes gifAppear {
+  from {
+    opacity: 0;
+    transform: scale(.96);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes countdownPop {
+  from {
+    transform: scale(.85);
+  }
+
+  to {
+    transform: scale(1.08);
+  }
+}
+
+/* SMALL SCREENS */
+
+@media (max-width: 600px) {
+  .movie-page {
+    padding: 12px 9px 20px;
+  }
+
+  .movie-frame {
+    height: 52vh;
+    min-height: 230px;
+    border-radius: 18px;
+  }
+
+  .movie-header h1 {
+    font-size: 27px;
+  }
+
+  .action-area p {
+    font-size: 15px;
+  }
+
+  .surprise-button {
+    padding: 12px 25px;
+    font-size: 16px;
+  }
+}
+
+
+.movie-progress {
+  width: min(90%, 700px);
+  margin: 14px auto;
+  padding: 15px 22px;
+  background: #ffffffc9;
+  border: 2px solid white;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px #95678b20;
+}
+
+.progress-heading {
+  display: flex;
+  justify-content: space-between;
+  color: #92547b;
+  font-weight: 800;
+}
+
+.progress-track {
+  height: 13px;
+  margin-top: 10px;
+  background: #eed9e9;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #e99abb, #a879d0);
+  border-radius: 20px;
+  transition: width .12s linear;
+}
+
+.movie-progress p,
+.action-area p {
+  color: #92547b;
+  font-weight: 700;
+}
+
+.wish-message {
+  text-align: center;
+  color: #a64e88;
+  padding: 25px;
+  animation: appear .8s ease;
+}
+
+.wish-message div {
+  font-size: clamp(100px, 18vw, 190px);
+}
+
+.wish-message h2 {
+  font-size: clamp(35px, 6vw, 60px);
+  margin: 5px;
+}
+
+.wish-message p {
+  font-size: 18px;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+
+/* WISH SCENE */
+
+.wish-scene {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  animation: wishAppear 1s ease;
+}
+
+.wish-image {
+  width: 100%;
+  height: 75%;
+  max-width: 900px;
+  object-fit: contain;
+  border-radius: 20px;
+}
+
+.wish-scene h2 {
+  color: #b34e91;
+  font-size: clamp(30px, 5vw, 52px);
+  margin: 5px 0;
+}
+
+.wish-scene p {
+  color: #92547b;
+  font-size: 17px;
+  margin: 3px;
+}
+
+/* COUNTDOWN */
+
+.countdown-display {
+  color: #d86b9f;
+  font-size: clamp(150px, 28vw, 260px);
+  font-weight: 800;
+  line-height: 1;
+  text-shadow: 0 8px 0 #f7c5dc;
+  animation: countdownPop .8s ease infinite alternate;
+}
+
+.countdown-sparkle {
+  font-size: 38px;
+  margin-top: 20px;
+  animation: sparkleFloat .7s ease-in-out infinite alternate;
+}
+
+/* CELEBRATION */
+
+.celebration-gif {
+  animation: celebrationZoom 1s ease;
+}
+
+.celebration-message h2 {
+  color: #b34e91;
+  font-size: clamp(28px, 5vw, 44px);
+}
+
+@keyframes wishAppear {
+  from {
+    opacity: 0;
+    transform: scale(.88);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes countdownPop {
+  from {
+    transform: scale(.8);
+    opacity: .6;
+  }
+  to {
+    transform: scale(1.1);
+    opacity: 1;
+  }
+}
+
+@keyframes sparkleFloat {
+  from {
+    transform: translateY(5px) rotate(-8deg);
+  }
+  to {
+    transform: translateY(-10px) rotate(8deg);
+  }
+}
+
+@keyframes celebrationZoom {
+  from {
+    opacity: 0;
+    transform: scale(.85);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (max-width: 600px) {
+  .wish-image {
+    height: 65%;
+  }
+
+  .wish-scene p {
+    font-size: 14px;
+  }
+}
+
+
+/* FLOATING PARTY DECORATIONS */
+
+.movie-page {
+  position: relative;
+}
+
+.party-floaters {
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  z-index: 5;
+}
+
+.party-floaters span {
+  position: absolute;
+  bottom: -80px;
+  font-size: 34px;
+  animation: balloonFloat 9s linear infinite;
+}
+
+.party-floaters span:nth-child(1) {
+  left: 8%;
+  animation-delay: 0s;
+}
+
+.party-floaters span:nth-child(2) {
+  left: 27%;
+  animation-delay: 2s;
+}
+
+.party-floaters span:nth-child(3) {
+  left: 68%;
+  animation-delay: 1s;
+}
+
+.party-floaters span:nth-child(4) {
+  left: 88%;
+  animation-delay: 3s;
+}
+
+.party-floaters span:nth-child(5) {
+  left: 48%;
+  animation-delay: 4s;
+}
+
+@keyframes balloonFloat {
+  from {
+    transform: translateY(0) rotate(-12deg);
+    opacity: 0;
+  }
+
+  15% {
+    opacity: 1;
+  }
+
+  to {
+    transform: translateY(-115vh) rotate(15deg);
+    opacity: 0;
+  }
+}
+
+/* FIFTH GIF: SOFTER AND MORE CROPPED */
+
+img[src*="cake-face-fun"] {
+  object-fit: cover;
+  object-position: center 45%;
+  transform: scale(1.025);
+  filter: brightness(.90) saturate(.94);
+  border-radius: 20px;
+}
+
+/* CAMERA PHOTO BOOTH */
+
+.camera-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: #442344d9;
+  display: grid;
+  place-items: center;
+  padding: 15px;
+  overflow-y: auto;
+}
+
+.camera-card {
+  position: relative;
+  width: min(650px, 100%);
+  padding: 25px;
+  background: #fff5fb;
+  border: 3px solid white;
+  border-radius: 28px;
+  text-align: center;
+  box-shadow: 0 20px 60px #0004;
+}
+
+.camera-card h2 {
+  color: #a64e88;
+}
+
+.camera-close {
+  position: absolute;
+  right: 15px;
+  top: 12px;
+  border: 0;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  background: #f4d9e9;
+  color: #914c83;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* PORTRAIT CAMERA FRAME */
+.camera-preview {
+  position: relative;
+  width: min(100%, 440px);
+  aspect-ratio: 4 / 5;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 22px;
+  background: #f5e4f0;
+}
+
+.camera-preview video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transform: scaleX(-1);
+}
+
+.camera-frame-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.captured-photo img {
+  display: block;
+  width: min(80%, 440px);
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  margin: 0 auto;
+  border-radius: 20px;
+}
+
+.thank-you {
+  color: #b34e91;
+  font-size: clamp(32px, 8vw, 50px);
+  font-weight: 800;
+  animation: appear .8s ease;
+}
+
+.camera-error {
+  color: #c04769;
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  .camera-card {
+    padding: 18px 12px;
+  }
+}
+
+
+/* TWO BUTTONS IN ONE ROW */
+
+.photo-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: nowrap;
+  margin: 20px auto;
+}
+
+.photo-actions .surprise-button {
+  flex: 1;
+  max-width: 230px;
+  min-width: 0;
+  padding: 16px 12px;
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+/* WORKING CLOSE BUTTON */
+
+.camera-close {
+  position: absolute;
+  z-index: 10;
+  right: 15px;
+  top: 12px;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: #f4d9e9;
+  color: #914c83;
+  font-size: 22px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.camera-close:hover {
+  transform: rotate(90deg);
+  background: #efc4df;
+}
+
+@media (max-width: 480px) {
+  .photo-actions {
+    gap: 8px;
+  }
+
+  .photo-actions .surprise-button {
+    font-size: 12px;
+    padding: 13px 7px;
+  }
+}
