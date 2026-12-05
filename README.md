@@ -53,4 +53,4 @@ Deployed using Netlify.
 
 ---
 
-Made with ❤️ as a special birthday surprise.
+Made with ❤️ by Krisha as a special birthday surprise.
